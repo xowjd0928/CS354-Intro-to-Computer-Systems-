@@ -1,0 +1,13 @@
+Script started on 2023-03-11 17:05:09-06:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="117" LINES="63"]
+[?2004h[taejeong@vm-instunix-05] (1)$ make
+[?2004lgcc -g -c -Wall -m32 -fpic p3Heap.c
+gcc -shared -Wall -m32 -o libheap.so p3Heap.o
+[?2004h[taejeong@vm-instunix-05] (2)$ cd tests
+[?2004l[?2004h[taejeong@vm-instunix-05] (3)$ make partA
+[?2004l./test_alloc1
+Unexpected error.
+make: *** [Makefile:12: partA] Aborted (core dumped)
+[?2004h[taejeong@vm-instunix-05] (4)$ exit
+[?2004lexit
+
+Script done on 2023-03-11 17:05:26-06:00 [COMMAND_EXIT_CODE="2"]

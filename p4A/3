@@ -1,0 +1,17 @@
+PIN:MEMLATENCIES 1.0. 0x0
+#
+# DCACHE stats
+#
+# L1 Data Cache:
+# Load-Hits:               428499   97.96%
+# Load-Misses:               8924    2.04%
+# Load-Accesses:           437423  100.00%
+# 
+# Store-Hits:              206694   95.24%
+# Store-Misses:             10323    4.76%
+# Store-Accesses:          217017  100.00%
+# 
+# Total-Hits:              635193   97.06%
+# Total-Misses:             19247    2.94%
+# Total-Accesses:          654440  100.00%
+
